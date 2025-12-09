@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1054499431720",
+    "firebase_url": "https://annisaprak-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "annisaprak",
+    "storage_bucket": "annisaprak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054499431720:android:d9624b144b6d61d5bb1c1d",
+        "android_client_info": {
+          "package_name": "com.annisa.postes8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4smdkhuk5ZtgcZjSh444ScKwd4GVfJ4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054499431720:android:7a244e1502910005bb1c1d",
+        "android_client_info": {
+          "package_name": "com.annisa.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4smdkhuk5ZtgcZjSh444ScKwd4GVfJ4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
